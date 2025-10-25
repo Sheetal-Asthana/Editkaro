@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="a4_style.css">
+</head>
+<header class="site-header">
+<div class="container">
+<h1 class="brand">Editkaro<span>.in</span></h1>
+<p class="tag">Social Media Marketing & Video Editing Agency</p>
+</div>
+</header>
+
+
+<main class="container">
+<section class="controls">
+<div class="filters" role="tablist" aria-label="Filter categories">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="short">Short-form</button>
+<button class="filter-btn" data-filter="long">Long-form</button>
+<button class="filter-btn" data-filter="gaming">Gaming</button>
+<button class="filter-btn" data-filter="football">Football</button>
+<button class="filter-btn" data-filter="ecommerce">eCommerce</button>
+<button class="filter-btn" data-filter="doc">Documentary</button>
+<button class="filter-btn" data-filter="grading">Color Grading</button>
+<button class="filter-btn" data-filter="anime">Anime</button>
+<button class="filter-btn" data-filter="ads">Ads</button>
+</div>
+
+
+<div class="search-wrap">
+<input id="searchInput" type="search" placeholder="Search by title or tag..." />
+</div>
+</section>
+
+
+<section id="gallery" class="gallery">
+<!-- Video cards inserted here. Use the sample data in js/main.js to populate -->
+</section>
+
+
+<section class="cta">
+<h2>Want a custom edit?</h2>
+<p>Contact us for personalized video editing and social media growth packages.</p>
+<a class="btn" href="#contact">Get In Touch</a>
+</section>
+
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Email: hello@editkaro.in &nbsp; | &nbsp; Phone: +91 90000 00000</p>
+</section>
+</main>
+
+
+<!-- Lightbox / Modal -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+<div class="lightbox-content" role="dialog" aria-modal="true">
+<button id="closeLightbox" class="close" aria-label="Close">✕</button>
+<div id="lightboxBody"></div>
+<div id="lightboxMeta" class="meta"></div>
+</div>
+</div>
+
+
+<footer class="site-footer">
+<div class="container">© Editkaro.in — Portfolio demo</div>
+</footer>
+
+
+<script src="a4_script.js"></script>
+</body>
+</html>
